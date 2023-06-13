@@ -8,5 +8,5 @@ The following command line arguments are available:
 |--skip-update|Turn off auto update.|
 |--remote-access|Enable remote access to the Jupyter Lab server. Off by default.|
 |--port|TCP port used by the Jupyter Lab server.|
-|--no-browser|Do not open the browser on the application start.|
+|--no-browser|Do not open the browser window on the application start.|
 |--output-dir|Path to the directory with generated images.|
