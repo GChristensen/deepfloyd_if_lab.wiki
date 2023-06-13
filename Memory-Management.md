@@ -1,4 +1,4 @@
-DeepFloyd IF Lab uses sequential load of checkpoints to optimize memory usage for GPUs with lower thatn 24GB of VRAM.
+DeepFloyd IF Lab uses sequential loading of checkpoints to optimize memory usage for GPUs with lower than 24GB of VRAM.
 
 The following memory layouts are available:
 * I+II+III (24GB) - all stage models are loaded to memory.
