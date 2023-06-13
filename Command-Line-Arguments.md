@@ -10,6 +10,7 @@ The following command line arguments are available:
 |--port &lt;n&gt;|TCP port used by the Jupyter Lab server.|
 |--no-browser|Do not open the browser window on the application start.|
 |--output-dir|Path to the directory with generated images.|
+|--debug|Enable debug output in notebooks.|
 
 To override the default startup options, create a file named `user.xsh` at the application directory.
 In this file it is possible to specify the user command line arguments in the following format:
