@@ -12,6 +12,6 @@ The following command line arguments are available:
 |--output-dir|Path to the directory with generated images.|
 
 To override the default startup options, create a file named `user.xsh` at the application directory.
-It may contain user command line arguments in the following format:
+In this file it is possible to specify the user command line arguments in the following format:
 
 `$USER_ARGS="--no-browser --skip-update --remote-access --port 8889"`
