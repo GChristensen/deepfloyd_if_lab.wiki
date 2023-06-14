@@ -4,7 +4,7 @@ The following command line arguments are available:
 |---|---|
 |--device|The GPU device to use. `cuda:0` is the default.|
 |--t5-on-gpu|Run T5 encoder on GPU. Off by default.|
-|--t5-dtype &lt;dtype&gt;|The data type used by T5 encoder. The possible values are `bfloat16` and `float32` (default). `bfloat16` takes less memory but requires AVX-512 instruction set support.|
+|--t5-dtype &lt;dtype&gt;|The data type used by T5 encoder. The possible values are `bfloat16` and `float32` (default). `bfloat16` is faster and takes less memory but requires AVX-512 instruction set.|
 |--skip-update|Turn off auto update.|
 |--remote-access|Enable remote access to the Jupyter Lab server. Off by default.|
 |--port &lt;n&gt;|TCP port used by the Jupyter Lab server.|
